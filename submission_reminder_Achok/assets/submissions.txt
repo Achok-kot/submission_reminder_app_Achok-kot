@@ -1,0 +1,13 @@
+student, assignment, submission status
+Chinemerem, Shell Navigation, not submitted
+Chiagoziem, Git, submitted
+Divine, Shell Navigation, not submitted
+Anissa, Shell Basics, submitted
+Emmanuel, Python Introduction, submitted
+Aisha, Shell Permissions, not submitted
+Daniel, Git Branching, submitted
+Grace, Loops and Conditions, not submitted
+Kelvin, Python Functions, submitted
+Sarah, Shell Navigation, not submitted
+Michael, Database Design, submitted
+Lisa, Web Development, not submitted
