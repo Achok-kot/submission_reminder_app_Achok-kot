@@ -13,6 +13,7 @@ read assignment_name
 
 # Update the config.env file with the new assignment name
 sed -i "s/^ASSIGNMENT=.*/ASSIGNMENT=\"$assignment_name\"/" config/config.env
+sed -i 's/\r$//' config/config.env
 
 echo "Assignment updated to: $assignment_name"
 echo "Configuration saved in config/config.env"
